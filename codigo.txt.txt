@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 print("Hello world");
 print("How are you");
+=======
+print("Hello world");
+>>>>>>> parent of 15d87f4 (Update codigo.txt.txt)
